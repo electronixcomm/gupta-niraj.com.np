@@ -346,6 +346,9 @@ s.gone{color:var(--muted)}
   <p>In Units 4 and 5 every circuit was <b>combinational</b>: its outputs depend only on the inputs present now. Most real systems also need <b>memory</b>. A <b>sequential circuit</b> is a combinational circuit plus memory elements connected in a feedback path. The bits stored in the memory elements at any time are the <b>state</b> of the circuit.</p>
   <p>The outputs depend on the external inputs <i>and</i> the present state. The next state also depends on the inputs and the present state. So a sequential circuit is described by a <b>time sequence</b> of inputs, outputs and internal states.</p>
   </div>
+  <div class="note">
+  <b>Latch vs. flip-flop at a glance:</b> A <b>latch</b> is level-sensitive (transparent while enabled). A <b>flip-flop</b> is edge-triggered (samples input only on a clock transition and holds between edges).
+</div>
   <div class="diag" style="max-width:560px"><svg viewBox="0 0 520 170" role="img" aria-label="Block diagram of a sequential circuit: inputs enter a combinational circuit, which drives the outputs and the memory elements; the memory elements feed back into the combinational circuit">
     <rect class="blk" x="140" y="20" width="150" height="70" rx="6"/><text x="215" y="50" text-anchor="middle" font-size="13">Combinational</text><text x="215" y="68" text-anchor="middle" font-size="13">circuit</text>
     <rect class="blk" x="320" y="95" width="120" height="55" rx="6"/><text x="380" y="119" text-anchor="middle" font-size="13">Memory</text><text x="380" y="136" text-anchor="middle" font-size="13">elements</text>
