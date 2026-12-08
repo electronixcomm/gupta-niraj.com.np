@@ -603,7 +603,15 @@ html.nkg-toc-open #nkg-toc-scrim{display:block;z-index:2147483001}
 configure terminal
 vlan 10
  name SALES
-exit</pre>
+exit
+!create multiple vlan in one go ( 2 ways to do)
+!1st way of creating multiple vlan using commma seprated
+          vlan 12,13,20
+          name multiple_Vlan
+!2nd way of creating multiple vlan using hyphen (-)
+          vlan 2051-2051
+          name ranged_Vlan
+          </pre>
           <p class="step-note">This alone doesn't move any traffic yet — it only defines VLAN 10 to exist on this switch, with a human-readable name attached. Naming is optional but strongly recommended; an unnamed VLAN 10 six months from now is just a number.</p>
         </div></div>
       </div>
